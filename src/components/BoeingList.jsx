@@ -3,7 +3,7 @@ import { BOEING_AIRCRAFT } from "./AircraftData";
 
 export default function BoeingList ({onSelectAircraft}){
     return(
-        <div>
+        <div className = "list">
             {BOEING_AIRCRAFT.map((aircraft) => (
                 <AircraftCard
                     onSelect={() => onSelectAircraft(aircraft)}

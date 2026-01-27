@@ -3,7 +3,7 @@ import { AIRBUS_AIRCRAFT } from "./AircraftData";
 
 export default function AirbusList({onSelectAircraft}){
     return(
-        <div>
+        <div className = "list">
             {AIRBUS_AIRCRAFT.map((aircraft) => (
             <AircraftCard
                 key = {aircraft.id}
